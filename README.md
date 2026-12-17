@@ -2,7 +2,7 @@
 
 Analyze **Blackboard Ultra attempt logs** for AI-assistance signals in unproctored quizzes, with FERPA-safe reporting built in.
 
-Students copy quiz questions into chatbots and answer faster than a human can read them. Blackboard's per-question timing exposes it: this pipeline scrapes the attempt logs for every student × quiz combination via Playwright, flags answers saved faster than reading-speed benchmarks (default: 25s multiple choice / 10s true-false), classifies students (LIKELY AI / POSSIBLE AI / UNLIKELY), and produces a shareable HTML report with five figures.
+Based on the hypothesis that students may copy quiz questions into chatbots and answer faster than a human can read them. Blackboard's per-question timing exposes it: this pipeline scrapes the attempt logs for every student × quiz combination via Playwright, flags answers saved faster than reading-speed benchmarks (default: 25s multiple choice / 10s true-false), classifies students (LIKELY AI / POSSIBLE AI / UNLIKELY), and produces a shareable HTML report with five figures.
 
 ## What you get
 
