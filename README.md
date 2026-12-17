@@ -4,6 +4,8 @@ Analyze **Blackboard Ultra attempt logs** for AI-assistance signals in unproctor
 
 Based on the hypothesis that students may copy quiz questions into chatbots and answer faster than a human can read them. Blackboard's per-question timing exposes it: this pipeline scrapes the attempt logs for every student × quiz combination via Playwright, flags answers saved faster than reading-speed benchmarks (default: 25s multiple choice / 10s true-false), classifies students (LIKELY AI / POSSIBLE AI / UNLIKELY), and produces a shareable HTML report with five figures.
 
+To protect student rights under FERPA, use only with an institutionally licensed AI or a local LLM running on your own machine. 
+
 ## What you get
 
 - **`scripts/scrape.py`** — Playwright scraper for Blackboard Ultra attempt logs. Resumable via checkpoint, handles pagination, JS-level clicking through the gradebook's individual-grades panel, per-question-type timing extraction.
