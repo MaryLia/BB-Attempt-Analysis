@@ -1,0 +1,15 @@
+# scrape/analyze outputs (contain student data)
+out/
+session.json
+meta.json
+harvest.json
+checkpoint.json
+name_map_PRIVATE.json
+*_PRIVATE.csv
+report_named/
+__pycache__/
+*.pyc
+
+# browser diagnostics from failed navigation
+fail_nav_*
+probe_*
